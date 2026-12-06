@@ -190,12 +190,12 @@ body {
 
 .foot-brand .foot-logo-img {
   display: block;
-  width: 230px;
+  width: 262px;
   height: auto;
   margin-bottom: 20px;
 }
 
 @media (max-width: 760px) {
   .nav-logo.tek-logo img { height: 19px; }
-  .foot-brand .foot-logo-img { width: 190px; }
+  .foot-brand .foot-logo-img { width: 212px; }
 }
