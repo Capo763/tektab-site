@@ -159,15 +159,6 @@ body {
   color: #ffffff;
 }
 
-.foot-wordmark {
-  color: rgba(255, 255, 255, 0.22);
-}
-
-.foot-wordmark text {
-  fill: transparent;
-  stroke: rgba(255, 255, 255, 0.28);
-}
-
 /* Tuiles du portrait d'entreprise (images retirées) */
 .film-shot {
   background: #1e2836 !important;
