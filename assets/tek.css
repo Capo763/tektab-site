@@ -1,0 +1,201 @@
+/* Identité TekTab SA — surcharges apportées au gabarit */
+
+/* Palette TekTab SA : anthracite, bleu électrique, gris acier, blanc */
+:root {
+  --bg: #ffffff;
+  --bg-2: #eff2f6;
+  --card: #ffffff;
+  --ink: #151c26;
+  --ink-2: #3a4553;
+  --ink-3: #6b7787;
+  --line: rgba(21, 28, 38, 0.12);
+  --green: #1565c0;
+  --teal: #0f4c92;
+  --grad: linear-gradient(120deg, #1565c0 0%, #3d8be0 100%);
+  --dark: #151c26;
+  --dark-2: #1e2836;
+  --copper: #151c26;
+  --acier: #b8c1cc;
+  color-scheme: light;
+}
+
+body {
+  background: #ffffff;
+  color: #151c26;
+}
+
+.nav-logo.tek-logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  line-height: 1;
+  text-transform: none;
+}
+
+.nav-logo.tek-logo sup {
+  font-size: 0.52em;
+  letter-spacing: 0.04em;
+  color: var(--green);
+  font-weight: 700;
+}
+
+/* Le logo 3D d'origine et son masque de marque sont retirés */
+#logo3d,
+.hero-fallback,
+.hero-reveal {
+  display: none !important;
+}
+
+/* Le hero redevient un bloc normal : la page défile sans épinglage */
+.pin-spacer {
+  display: block !important;
+  height: auto !important;
+  padding-bottom: 0 !important;
+  max-height: none !important;
+}
+
+.hero {
+  isolation: isolate;
+  position: relative !important;
+  inset: auto !important;
+  left: auto !important;
+  top: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  transform: none !important;
+  min-height: auto !important;
+}
+
+/* la section suivante remontait sous le hero épinglé */
+.sec.komp {
+  margin-top: 0 !important;
+}
+
+.hero-stage {
+  position: absolute !important;
+  inset: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  opacity: 0.42;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-plate {
+  inset: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+.hero-plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.94) 38%,
+    rgba(255, 255, 255, 0.55) 62%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+/* Palette TekTab : le trait décoratif du hero utilisait une teinte verte du gabarit */
+.arc-wrap canvas {
+  display: none !important;
+}
+
+/* Pied de page : fond anthracite et textes lisibles (le gabarit utilisait un vert sombre) */
+.foot-bottom {
+  background: #151c26 !important;
+  color: #ffffff;
+}
+
+.foot-bottom .foot-h,
+.foot-bottom .legal a,
+.foot-bottom .legal span,
+.foot-bottom p,
+.foot-bottom li,
+.foot-bottom a {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.foot-bottom .foot-h {
+  color: #b8c1cc;
+}
+
+.foot-bottom .legal {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+
+.foot-logo,
+.foot-logo text,
+.foot-logo-name,
+.foot-logo-subtitle {
+  fill: currentColor;
+  color: #ffffff;
+}
+
+.foot-wordmark {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+.foot-wordmark text {
+  fill: transparent;
+  stroke: rgba(255, 255, 255, 0.28);
+}
+
+/* Tuiles du portrait d'entreprise (images retirées) */
+.film-shot {
+  background: #1e2836 !important;
+}
+
+/* Bande « atelier » : la carte d'origine (Bâle) est retirée, la photo occupe la bande */
+.band-photo {
+  width: 100% !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  object-position: 50% 42%;
+}
+
+/* Logo vectoriel TekTab SA (wordmark + ligne de circuit) */
+.nav-logo.tek-logo img {
+  display: block;
+  height: 22px;
+  width: auto;
+}
+
+.foot-brand .foot-logo-img {
+  display: block;
+  width: 230px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 760px) {
+  .nav-logo.tek-logo img { height: 19px; }
+  .foot-brand .foot-logo-img { width: 190px; }
+}
